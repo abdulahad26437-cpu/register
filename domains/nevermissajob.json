@@ -1,0 +1,10 @@
+{
+    "description": "Never Miss a Job demo",
+    "owner": {
+        "username": "abdulahad26437-cpu",
+        "email": "abdulahad26437@gmail.com"
+    },
+    "records": {
+        "CNAME": "abdulahad26437-cpu.github.io"
+    }
+}
